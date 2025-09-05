@@ -23,31 +23,31 @@ class WebdockHeaderObject implements ArrayAccess, Iterator
     {
         return $this->headers;
     }
-    public function current()
+    public function current(): mixed
     {
         return $this->headers[$this->position];
     }
 
-    public function rewind()
+    public function rewind(): void
     {
         $this->position = 0;
     }
 
-    public function key()
+    public function key(): mixed
     {
         return $this->position;
     }
 
-    public function next()
+    public function next(): void
     {
         ++$this->position;
     }
 
-    public function valid()
+    public function valid(): bool
     {
         return isset($this->headers[$this->position]);
     }
-    public function offsetSet($offset, $value)
+    public function offsetSet($offset, $value): void
     {
         if (is_null($offset)) {
             $this->headers[] = $value;
@@ -56,17 +56,17 @@ class WebdockHeaderObject implements ArrayAccess, Iterator
         }
     }
 
-    public function offsetExists($offset)
+    public function offsetExists($offset): bool
     {
         return isset($this->headers[$offset]);
     }
 
-    public function offsetUnset($offset)
+    public function offsetUnset($offset): void
     {
         unset($this->headers[$offset]);
     }
 
-    public function offsetGet($offset)
+    public function offsetGet($offset): mixed
     {
         return isset($this->headers[$offset]) ? $this->headers[$offset] : null;
     }

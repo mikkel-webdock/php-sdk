@@ -8,7 +8,7 @@ final class Client
     const VERSION = 'v1.0.0';
     private $client;
 
-    public function __construct($token, $appName = '', callable $handler = null)
+    public function __construct($token, $appName = '', ?callable $handler = null)
     {
         $xClient = sprintf('webdock-php-sdk/%s', self::VERSION);
         $config = [
