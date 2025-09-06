@@ -1,6 +1,10 @@
 # php-sdk
-![CI](https://github.com/webdock-io/php-sdk/workflows/CI/badge.svg)
 > PHP SDK Library / Wrapper for the [Webdock](https://webdock.io) API
+
+## Prerequisites
+Before you can use this php-sdk, you need a Webdock API Token.
+
+You can generate an API token from your Webdock account dashboard in the API Tokens section.
 
 ## Installation
 
